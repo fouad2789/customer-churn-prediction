@@ -6,9 +6,6 @@ This project showcases an end-to-end, production-ready approach to churn modelin
 
 ---
 
-## Project Notebook 📓
-
-Explore the code and methodology in the [Google Colab Notebook](https://colab.research.google.com/drive/1wN07WXLO-mUPvVJQV64q-6casNfe3lZv?usp=sharing). This notebook includes all the steps for data preprocessing, feature engineering, model training, and evaluation.
 
 ---
 
@@ -43,7 +40,7 @@ Follow these steps to set up and run the application locally:
 ### Step 1: Clone the Repository
 First, clone the repository and navigate to the project directory:
 ```bash
-git clone https://github.com/Parag000/Customer-Churn-Prediction.git
+git clone https://github.com/fouad2789/customer-churn-prediction.git
 cd customer-churn-prediction
 ```
 
